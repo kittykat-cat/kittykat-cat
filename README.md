@@ -2,17 +2,11 @@
 Haiku for everrrrrrrrrrrrrrrrrrryone
 
 ```
-kitty kitty 
+kit kit kit kit kit
 
-kit kit kit 
+kitty kitty kitty kat 
 
-kat kat kat
-
-kaity kaity
-
-kat kat kat
-
-kitty kitty
+kit kit kit kit kit
 ```
 
 
